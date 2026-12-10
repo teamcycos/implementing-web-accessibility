@@ -25,7 +25,7 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}
 
       - id: get_playwright_version
-        uses: atos-actions/get-playwright-version@8f37f8a8ac44caee931e9e878febaadb33266d6f # v2.0.29
+        uses: atos-actions/get-playwright-version@84ce510a76c5df1076a960d42391ea42bcc8f393 # v2.0.30
 
   lint-and-unit:
     name: '🧹 Lint & Unit Tests'
